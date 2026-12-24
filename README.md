@@ -8,8 +8,8 @@ Full-stack engineer in Tbilisi, Georgia. I build web applications with **TypeScr
 
 | Project | What to look at |
 | --- | --- |
-| [Angular map component](https://github.com/bekajorjikia/ms-maps-ui-libs) | Pass in a point, line or polygon as WKT. The component draws it and adjusts the OpenLayers map to fit. |
-| [Currency conversion API](https://github.com/bekajorjikia/currency-converter) | A NestJS service that caches exchange rates in Redis and uses exponential backoff and a circuit breaker for provider requests. |
+| [Angular map component](https://github.com/bekajorjikia/ms-maps-ui-libs) | An early version of the component that renders WKT geometry on an OpenLayers map and fits the view to the result. |
+| [Currency conversion API](https://github.com/bekajorjikia/currency-converter) | A NestJS API that caches rates in Redis and shares one provider request across concurrent cache misses. |
 | [WebRTC messenger](https://github.com/bekajorjikia/msda-chat) | An Angular client with PeerJS for messages and video calls. A [Socket.IO server](https://github.com/bekajorjikia/msda-chat-signaling-server) handles presence and call notifications. |
 | [Miora](https://github.com/bekajorjikia/miora) | A bilingual restaurant menu with a staff dashboard, built with Next.js and Supabase. [View demo](https://miora-eight.vercel.app) |
 
